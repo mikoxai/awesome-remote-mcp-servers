@@ -4624,6 +4624,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [VidFare](https://vidfare.com/mcp/) `https://mcp.vidfare.com/mcp`
   [![VidFare MCP connector](https://glama.ai/mcp/connectors/com.vidfare/vidfare/badges/score.svg)](https://glama.ai/mcp/connectors/com.vidfare/vidfare)
   🔓 - Compare AI video prices per second, estimate clip costs, find cheapest options, and browse deals across 9 models.
+- [VidLab](https://vidlab.ai/docs) `https://vidlab.ai/mcp`
+  [![VidLab MCP connector](https://glama.ai/mcp/connectors/ai.vidlab/vid-lab/badges/score.svg)](https://glama.ai/mcp/connectors/ai.vidlab/vid-lab)
+  🔐 - Generate AI videos, images, audio, and UGC ads across 95 models with upfront USD quotes and $0 failed runs.
 - [Vidova](https://vidova.ai) `https://mcp.vidova.ai/mcp`
   [![Vidova MCP connector](https://glama.ai/mcp/connectors/ai.vidova/vidova/badges/score.svg)](https://glama.ai/mcp/connectors/ai.vidova/vidova)
   🔐 - Edit videos on a real timeline, generate clips, music and voice, track faces and render finished cuts.
